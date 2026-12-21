@@ -1,6 +1,6 @@
 cask "agterm" do
-  version "1.5.0"
-  sha256 "78b03ce84eaf6223776bd7e57a20ed80103fe92782bf7fd3cd23b574132a339a"
+  version "1.5.1"
+  sha256 "f9e7a0e4667339fb48b99f2d74eb19086d2e9a2094cc998187ed6d2c524e878c"
 
   url "https://github.com/neelsatyavolu/agterm/releases/download/v#{version}/agterm-#{version}.zip"
   name "agterm"
