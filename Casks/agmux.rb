@@ -1,13 +1,13 @@
 cask "agmux" do
-  version "4.4.1"
+  version "4.4.2"
 
   on_arm do
-    sha256 "ef54d31dc87691cd2e7e3af00903c1b42ac450a57957d1bf34656c9f8c8cf04d"
+    sha256 "04b4b5e0622add799675e8d39e8e660f19fab3deab58a7afaed0eda3b292c0bb"
     url "https://github.com/neelsatyavolu/agmux/releases/download/v#{version}/agmux_#{version}_aarch64.dmg"
   end
 
   on_intel do
-    sha256 "6ae922190036285b9d43e34e93851af0e7d2f0274364e56289192bbbb750e763"
+    sha256 "f57fdf5403f4e8f7280a49ad5144b609321daa7568669e896a49b0106478a134"
     url "https://github.com/neelsatyavolu/agmux/releases/download/v#{version}/agmux_#{version}_x64.dmg"
   end
 
